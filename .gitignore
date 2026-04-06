@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.class
+
+# Media & static (generated files)
+media/
+staticfiles/
+
+# Collected static (if using collectstatic)
+static/
+
+.env
+.env.*
+!.env.example
+
+venv/
+env/
+ENV/
+.venv/
+
+.pytest_cache/
+
+logs/
+*.log
+
+*.bak
+*.tmp
+
+db.sqlite3
